@@ -12,7 +12,7 @@ end
 -- ============================================================================
 local prompt = comp:AskUser("Layout Configuration", {
     {"FlowDir", "Dropdown", Name = "Flow Direction", Options = {"Vertical (Spine Down, Layers Left)", "Horizontal (Spine Left, Layers Top)"}, Default = "Vertical (Spine Down, Layers Left)"},
-    {"GapX", "Text", Name = "Horizontal Gap (X):", Default = "2.0"},
+    {"GapX", "Text", Name = "Horizontal Gap (X):", Default = "1.0"},
     {"GapY", "Text", Name = "Vertical Gap (Y):", Default = "0.5"},
     {"TileH", "Text", Name = "Tile Picture Height:", Default = "2.5"}
 })
